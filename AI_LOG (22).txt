@@ -1,0 +1,1 @@
+AI assistance: generated and reviewed a Java booking/inventory console solution from the provided problem PDF. Record your own edits and tests here before submission.\n

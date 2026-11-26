@@ -1,0 +1,1 @@
+# SkyHop\n\nCompile and run from this folder:\n\n```\njavac skyhop/Main.java\njava skyhop.Main\n```\n\nReview and test the program before submitting.\n

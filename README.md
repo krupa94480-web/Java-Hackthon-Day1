@@ -1,0 +1,1 @@
+# CrustCraft\n\nCompile and run from this folder:\n\n```\njavac crustcraft/Main.java\njava crustcraft.Main\n```\n\nReview and test the program before submitting.\n

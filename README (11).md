@@ -1,0 +1,1 @@
+# FitLife\n\nCompile and run from this folder:\n\n```\njavac fitlife/Main.java\njava fitlife.Main\n```\n\nReview and test the program before submitting.\n

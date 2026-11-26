@@ -1,0 +1,1 @@
+# ShowTime\n\nCompile and run from this folder:\n\n```\njavac showtime/Main.java\njava showtime.Main\n```\n\nReview and test the program before submitting.\n

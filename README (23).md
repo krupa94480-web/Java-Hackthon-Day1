@@ -1,0 +1,1 @@
+# FestPass\n\nCompile and run from this folder:\n\n```\njavac festpass/Main.java\njava festpass.Main\n```\n\nReview and test the program before submitting.\n

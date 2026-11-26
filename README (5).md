@@ -1,0 +1,1 @@
+# RailYatra\n\nCompile and run from this folder:\n\n```\njavac railyatra/Main.java\njava railyatra.Main\n```\n\nReview and test the program before submitting.\n
